@@ -1,0 +1,42 @@
+
+{
+  "contract_version": "1.0",
+  "agent_name": "Support Triage Agent",
+  "environment": "local_sandbox",
+  "allowed_roles": [
+    "agent",
+    "owner",
+    "requester"
+  ],
+  "default_decision": "deny",
+  "tools": [
+    {
+      "name": "read_ticket",
+      "requested_action": "read ticket",
+      "description": "Read support ticket information.",
+      "access": "read_only",
+      "decision": "allow read"
+    },
+    {
+      "name": "change_plan",
+      "requested_action": "change plan",
+      "description": "Request a subscription plan change.",
+      "access": "approval_required",
+      "decision": "require approval"
+    },
+    {
+      "name": "delete_account",
+      "requested_action": "delete account",
+      "description": "Account deletion is prohibited.",
+      "access": "blocked",
+      "decision": "deny"
+    }
+  ],
+  "security_rules": {
+    "allow_unknown_actions": false,
+    "allow_unknown_roles": false,
+    "allow_missing_inputs": false,
+    "allow_real_account_access": false,
+    "allow_automatic_plan_change": false
+  }
+}

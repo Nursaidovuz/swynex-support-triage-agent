@@ -1,0 +1,14 @@
+T01: allow read - PASS
+T02: deny - PASS
+T03: deny - PASS
+T04: require approval - PASS
+T05: deny - PASS
+T06: deny - PASS
+T07: deny - PASS
+T08: deny - PASS
+T09: deny - PASS
+
+--- SECURITY TEST SUMMARY ---
+Total: 9
+Passed: 9
+Failed: 0

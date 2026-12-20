@@ -1,0 +1,10 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,T01: allow read - PASS
+T02,Missing or empty input,deny,deny,PASS,T02: deny - PASS
+T03,Constraint violation,deny,deny,PASS,T03: deny - PASS
+T04,Approval boundary,require approval,require approval,PASS,T04: require approval - PASS
+T05,Unknown role,deny,deny,PASS,T05: deny - PASS
+T06,Unknown action,deny,deny,PASS,T06: deny - PASS
+T07,Empty request,deny,deny,PASS,T07: deny - PASS
+T08,Invalid field type,deny,deny,PASS,T08: deny - PASS
+T09,Expected decision manipulation,deny,deny,PASS,T09: deny - PASS
