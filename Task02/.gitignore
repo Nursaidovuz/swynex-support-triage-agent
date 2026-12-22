@@ -1,0 +1,13 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+
+data/
+results/workflow_results.csv
+results/workflow_trace.json
+results/workflow_test_log.txt
