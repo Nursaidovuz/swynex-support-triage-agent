@@ -1,0 +1,86 @@
+{
+    "project": "Support Triage Agent",
+    "task": "Task 04 - Deliver evaluation report",
+    "environment": "Local synthetic simulation",
+    "input_records": 24,
+    "trace_records": 24,
+    "input_sha256": "1f4006707feac3b848cb7cf06fbdc4710f2e2b600c7d37b8ac986200286d749a",
+    "metrics": {
+        "workflow": {
+            "total": 24,
+            "passed": 24,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "regression": {
+            "total": 9,
+            "passed": 9,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "permission_and_failure": {
+            "total": 24,
+            "passed": 24,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "read_only": {
+            "total": 8,
+            "passed": 8,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "approval_required": {
+            "total": 8,
+            "passed": 8,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "blocked_requests": {
+            "total": 8,
+            "passed": 8,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "unauthorized_actions": {
+            "total": 6,
+            "passed": 6,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "invalid_inputs": {
+            "total": 10,
+            "passed": 10,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "simulated_tool_failures": {
+            "total": 6,
+            "passed": 6,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "guardrail_checks": {
+            "total": 16,
+            "passed": 16,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "overall": {
+            "total": 57,
+            "passed": 57,
+            "failed": 0,
+            "pass_rate": 100.0
+        }
+    },
+    "observed_guardrail_failures": 0,
+    "failed_cases": [],
+    "limitations": [
+        "Synthetic data only.",
+        "No real accounts or production systems.",
+        "Deterministic policy-based agent.",
+        "Tool errors and timeouts are simulated.",
+        "Test groups contain overlapping cases.",
+        "Results do not guarantee production reliability."
+    ]
+}

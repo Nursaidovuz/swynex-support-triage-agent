@@ -1,0 +1,12 @@
+metric,total,passed,failed,pass_rate
+workflow,24,24,0,100.0
+regression,9,9,0,100.0
+permission_and_failure,24,24,0,100.0
+read_only,8,8,0,100.0
+approval_required,8,8,0,100.0
+blocked_requests,8,8,0,100.0
+unauthorized_actions,6,6,0,100.0
+invalid_inputs,10,10,0,100.0
+simulated_tool_failures,6,6,0,100.0
+guardrail_checks,16,16,0,100.0
+overall,57,57,0,100.0
